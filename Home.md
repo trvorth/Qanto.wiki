@@ -1,1 +1,1 @@
-Welcome to the hyperchain wiki!
+Welcome to the Qanto wiki!
